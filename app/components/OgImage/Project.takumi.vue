@@ -65,7 +65,10 @@ const meta = computed(() => [props.languages, props.role, props.dates].filter(Bo
     </div>
 
     <div class="flex items-center justify-between text-2xl">
-      <div style="font-weight: 600;">
+      <div
+        class="flex-1 min-w-0 mr-10 line-clamp-1"
+        style="font-weight: 600;"
+      >
         {{ meta }}
       </div>
       <div style="font-weight: 600;">
