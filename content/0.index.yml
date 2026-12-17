@@ -1,8 +1,8 @@
 title: Welcome to my portfolio!
-description: I'm Arnaud, a Computer Engineering student at UTBM with a solid foundation in software development and system optimization. Proficient in C, Rust, Python, and Java, I'm passionate about using technology to solve complex problems.
+description: I'm Arnaud, a Computer Engineering student at UTBM, now in a dual master's degree in AI at National Central University in Taiwan. I build native apps in Rust and work with language models, from fine-tuning to on-device inference.
 seo:
-  title: Arnaud Michel — Computer Engineering Student
-  description: Computer Engineering student at UTBM. Specialized in software development, system optimization, and full‑stack web development. Proficient in C, Rust, Python, Java, and modern web technologies.
+  title: Arnaud Michel — Computer Engineering & AI Student
+  description: Computer Engineering student at UTBM and dual master's student in AI at National Central University (Taiwan). LLMs and small language models, fine-tuning, RAG, Rust and native Linux apps.
 navigation: false
 hero:
   links:
@@ -20,20 +20,20 @@ hero:
       to: '#about'
 sections:
   - title: About me
-    description: Computer Engineering student at UTBM with strong foundations in software development, system optimization, and technical project management. I combine low‑level programming expertise with modern web development skills to design efficient and scalable solutions.
+    description: Computer Engineering student at UTBM, currently in a dual master's degree at National Central University in Taiwan. I combine solid systems programming with modern AI, from training and adapting language models to shipping native applications.
     id: about
     orientation: horizontal
     image: /images/index/ski.webp
     features:
-      - name: Engineering student
-        description: Studying Computer Engineering at UTBM with focus on software architecture, algorithms, and system optimization.
+      - title: Dual master's in AI
+        description: UTBM × National Central University (Taiwan) — NLP, Machine Learning and Deep Learning, followed by research on AI for language learning.
         icon: i-lucide-graduation-cap
-      - name: Full‑Stack developer
-        description: Experience with Angular, Node.js, Express, MongoDB, and building complete applications from design to deployment.
-        icon: i-lucide-code-2
-      - name: Systems & Performance
-        description: Proficient in C, C++, and Rust for high‑performance applications and embedded systems.
-        icon: i-lucide-cpu
+      - title: Language models
+        description: Transformers, LLMs and small language models, fine-tuning with LoRA, RAG pipelines and LLM agents.
+        icon: i-lucide-brain
+      - title: Native apps in Rust
+        description: GTK4 and libadwaita applications for Linux, published on Flathub.
+        icon: i-simple-icons-rust
   - title: Skills
     description: Technologies and languages I work with regularly across different domains.
     id: skills
@@ -41,15 +41,15 @@ sections:
     reverse: true
     image: /images/index/system.jpg
     features:
-      - name: C, C++ & Rust
-        description: Low‑level programming for performance‑critical applications and embedded systems.
+      - title: AI & LLMs
+        description: PyTorch and Hugging Face, LoRA / PEFT, RLHF / DPO, RAG and vector search, agents with MCP.
+        icon: i-simple-icons-huggingface
+      - title: Rust, C & C++
+        description: Systems programming, native desktop apps and embedded systems.
         icon: i-simple-icons-rust
-      - name: Java & Python
-        description: Object‑oriented design, data analysis, and backend development.
+      - title: Python & Web
+        description: Data pipelines and machine learning in Python, full‑stack web with Angular and Node.js.
         icon: i-simple-icons-python
-      - name: Web & Databases
-        description: Angular, Node.js, Express, MongoDB, SQL/PLSQL for full‑stack applications.
-        icon: i-simple-icons-angular
   - title: Projects
     description: A curated selection of my recent work — from systems programming to web applications. Each project showcases different skills and technologies.
     id: projects
@@ -58,24 +58,24 @@ features:
   title: Toolbox
   description: Technologies and methodologies I use to build efficient and maintainable solutions.
   items:
-    - title: C & C++
-      description: Systems programming and performance optimization.
-      icon: i-simple-icons-cplusplus
-    - title: Rust
-      description: Memory‑safe, high‑performance applications.
+    - title: LLMs & SLMs
+      description: Pretraining, fine-tuning with LoRA and preference optimization (RLHF, DPO).
+      icon: i-lucide-brain
+    - title: RAG & Agents
+      description: Embeddings, hybrid retrieval and reranking, tool calling and MCP.
+      icon: i-lucide-bot
+    - title: On-device AI
+      description: INT8 / INT4 quantization, distillation and inference on NPUs.
+      icon: i-lucide-cpu
+    - title: PyTorch
+      description: Training and evaluating deep learning models, from CNNs to Transformers.
+      icon: i-simple-icons-pytorch
+    - title: Rust & C/C++
+      description: Memory‑safe native applications and systems programming.
       icon: i-simple-icons-rust
-    - title: Python & Java
-      description: Backend development, data processing, and OOP design.
-      icon: i-simple-icons-python
-    - title: Angular & Node.js
-      description: Full‑stack web development with modern frameworks.
+    - title: Web & Databases
+      description: Angular, Node.js, SQL and MongoDB for full‑stack applications.
       icon: i-simple-icons-angular
-    - title: SQL & MongoDB
-      description: Relational and NoSQL databases for scalable data management.
-      icon: i-simple-icons-mongodb
-    - title: Agile Methods
-      description: Scrum and Kanban for collaborative project management.
-      icon: i-lucide-users
 cta:
   title: Let's work together
   description: Interested in collaboration or have questions about my work? Feel free to explore my projects or reach out.
