@@ -1,0 +1,1 @@
+import{Br as e,Lr as t,_i as n,gr as r,xr as i}from"#entry";var a=Object.assign(i({__name:`Pictures`,props:{orientation:{}},setup(i){return(a,o)=>(t(),r(`div`,{class:n([i.orientation===`vertical`?`flex-col space-y-4`:`flex-row   space-x-4`,`flex items-center justify-between`])},[e(a.$slots,`default`)],2))}}),{__name:`Pictures`});export{a as default};

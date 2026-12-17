@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Br as e,Lr as t,ei as n,gr as r,m as i,yr as a}from"#entry";import{t as o}from"./qME2ObG4.js";import{t as s}from"./BmP83cE4.js";var c={},l={class:`h-screen flex items-center justify-center px-4`},u=s(c,[[`render`,function(s,c){return t(),r(`div`,l,[a(i,{class:`absolute left-8 top-8 rounded-full z-10`,color:`neutral`,icon:`i-lucide-chevron-left`,size:`xl`,to:`/`,variant:`subtle`}),a(o,{class:`max-w-sm w-full`,variant:`subtle`},{default:n(()=>[e(s.$slots,`default`)]),_:3})])}]]);export{u as default};
