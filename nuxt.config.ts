@@ -8,6 +8,7 @@ export default defineNuxtConfig(
       '@vueuse/nuxt',
       '@nuxt/ui',
       '@nuxt/content',
+      '@nuxt/fonts',
       'nuxt-og-image',
       'nuxt-lucide-icons'
     ],
@@ -22,6 +23,10 @@ export default defineNuxtConfig(
     },
 
     css: ['~/assets/css/main.css'],
+
+    site: {
+      url: 'https://arnaudmichel.fr'
+    },
 
     routeRules: {
       '/background': {
@@ -52,6 +57,16 @@ export default defineNuxtConfig(
           braceStyle: '1tbs'
         }
       }
+    },
+
+    fonts: {
+      families: [
+        { name: 'Public Sans', global: true }
+      ]
+    },
+
+    ogImage: {
+      zeroRuntime: true
     }
   }
 )
