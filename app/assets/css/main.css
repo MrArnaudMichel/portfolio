@@ -23,7 +23,11 @@
 
   --color-primary: var(--color-green-500);
   --color-primary-accent: var(--color-green-400);
+}
 
+/* Nuxt UI semantic colours. Kept outside @theme (unlayered) so they always
+   override Nuxt UI's defaults, which live in the `theme` layer since 4.13. */
+:root {
   --ui-text-highlighted: var(--color-green-500);
   --ui-border: var(--color-green-500);
   --ui-border-accented: var(--color-green-500);
