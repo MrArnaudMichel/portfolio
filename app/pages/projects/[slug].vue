@@ -46,16 +46,23 @@ const dateDisplay = computed(() => {
   return hasEnd ? formatDate(p.end_date as Date | string) : 'Ongoing'
 })
 
-if (post.value.image?.src) {
-  useSeoMeta({
-    ogImage: post.value.image.src
-  })
-} else {
-  defineOgImage('Page', {
-    title: post.value.title,
-    description: post.value.description
-  })
-}
+const ogYears = (() => {
+  const p = post.value as unknown as MinimalPostDetail
+  const start = p?.start_date ?? p?.date
+  const year = (d?: Date | string) => d ? String(new Date(d).getFullYear()) : ''
+  if (!start) return p?.end_date ? year(p.end_date) : ''
+  return `${year(start)} – ${p?.end_date ? year(p.end_date) : 'Ongoing'}`
+})()
+
+defineOgImage('Project', {
+  title: post.value.title,
+  description: post.value.description,
+  badge: post.value.badge?.label,
+  image: post.value.image?.src,
+  languages: post.value.main_language,
+  role: post.value.role,
+  dates: ogYears
+})
 </script>
 
 <template>
