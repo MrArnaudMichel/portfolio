@@ -51,7 +51,7 @@ if (post.value.image?.src) {
     ogImage: post.value.image.src
   })
 } else {
-  defineOgImage('Saas', {
+  defineOgImage('Page', {
     title: post.value.title,
     description: post.value.description
   })

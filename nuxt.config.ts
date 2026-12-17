@@ -61,7 +61,9 @@ export default defineNuxtConfig(
 
     fonts: {
       families: [
-        { name: 'Public Sans', global: true }
+        { name: 'Acorn', src: '/fonts/arcon/Acorn-Bold.otf', weight: 700, global: true },
+        { name: 'Oak Sans', src: '/fonts/oaksans/OakSans-Regular.woff2', weight: 400, global: true },
+        { name: 'Oak Sans', src: '/fonts/oaksans/OakSans-SemiBold.woff2', weight: 600, global: true }
       ]
     },
 

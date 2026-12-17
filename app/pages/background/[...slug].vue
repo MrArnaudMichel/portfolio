@@ -37,7 +37,7 @@ useSeoMeta({
   ogDescription: description
 })
 
-defineOgImage('Saas')
+defineOgImage('Page')
 </script>
 
 <template>
